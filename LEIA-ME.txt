@@ -1,0 +1,13 @@
+SITE BASEADO NO REFERENCIAL ENVIADO
+
+- Troque a logo em assets/img/logo.png (PNG/SVG recomendado).
+- Ajuste as cores exatas em assets/css/style.css nas variáveis do :root.
+- Atualize o número de WhatsApp (wa.me/5565XXXXXXXXX) no rodapé e no botão.
+- Para mapa, insira um iframe do Google Maps na seção "Onde estamos".
+- Publicação rápida: Vercel/Netlify/GitHub Pages.
+
+PALETA ATUAL (PLACEHOLDER):
+--brand: #0f3d3e
+--accent: #1f7a8c
+--light: #f5fafb
+--dark:  #0b2a2b
